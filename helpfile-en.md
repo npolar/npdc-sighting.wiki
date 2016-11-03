@@ -1,13 +1,15 @@
-Login
+#Background
+
+#Login
 To enter a new observation in the database or to edit a draft entry, start by logging in to https://data.npolar.no/sighting. Use the "user menu" button located in the upper right corner (se picture below) XXXXXXXXX. If you do not have a data.npolar.no account, choose the "user menu" icon, write your e-mail address and choose the "email code"-button. You should then receive a one-time password and a link to update your password by email. If you know your login name but have forgotten your password,
 you can also use the button "email code". To see if you are really logged in, hover the mouse over the "user menu"-icon. If you are logged in, you will see your name instead of "user menu".
 
 If you do not see any green buttons to the right at all when you should be logged in, you are either not logged in or something is wrong. By hovering over the "user menu" button, you should see your login name as a check. If you only see "User menu", try to log in again. If you still do not succeed, contact mms@npolar.no.
 
-Language
+#Language
 We are trying to keep the database in English, but if you want Norwegian texts, you can use "Usermenu" and select "English" at the bottom of the menu. Then you will be able to switch to Norwegian texts.
 
-Get started
+#Get started
 Choose "Your observations" from the home page menu. To enter a new observation, choose "New", the green "+"-icon button in the top right corner (see screenshot below) XXXXXX.
 
 To edit an existing record not yet submitted, select the observation, and choose "Edit”, the green button in the right corner with a pencil-icon. When you are on the edit page, you can save your data by using the green "Save" button to the right with a disk symbol.
@@ -17,62 +19,62 @@ You can switch between tabs as you wish without saving, but you should save from
 On the last tab "Submit" when you set "Submit the observation" to "yes" and save, the observation will disappear from the search list. Once the observation is submitted you will not be able to change the information anymore. If you wish to add anything, contact mms@npolar.no.
 
 
-Tabs:
+#Tabs:
 
-Travel/Trip
-Observer's name:
+##Travel/Trip
+**Observer's name:**
 
-Observer's organisation:
+**Observer's organisation:**
 
-Contact information/email of the person reporting observation: We would like to et your email address (alt phone number) so we can contact you about the observation.
+**Contact information/email of the person reporting observation:** We would like to et your email address (alt phone number) so we can contact you about the observation.
 
-Platform: Many observations are done by ship, but also other means of transport.
+**Platform:** Many observations are done by ship, but also other means of transport.
 
-Platform comment: Usually the ship name.
+**Platform comment:** Usually the ship name.
 
-Start- and end date: For the expedition, cruise, trip or similar.
+**Start- and end date:** For the expedition, cruise, trip or similar.
 
-Link to NPI's expedition database: Only for the Norwegian Polar Institute staff. The expedition database is located under https://data.npolar.no/expedition/
+**Link to NPI's expedition database:** Only for the Norwegian Polar Institute staff. The expedition database is located under https://data.npolar.no/expedition/
 
 
-Observation
-Species: Choose amongst the species from the list. If you saw a whale but don't know which one, you can choose whale(unspecified) or similarly seal(unspecified).
+##Observation
+**Species:** Choose amongst the species from the list. If you saw a whale but don't know which one, you can choose whale(unspecified) or similarly seal(unspecified).
 
 If you saw an animal not on the list, choose "other species" and specify in the field below.
 
-Habitat: Where did you see the animal - was it on shore, in the water, on ice or another place?
+**Habitat:** Where did you see the animal - was it on shore, in the water, on ice or another place?
 
-Number of males, females and adult of unknown sex - count/estimate the number as closely as possible. This also goes for young adults or cub/calf/pups. The individuals should only be counted once. If in doubt, give the most likely number and specify in the observation comment field below.
+**Number of males, females and adult of unknown sex:** count/estimate the number as closely as possible. This also goes for young adults or cub/calf/pups. The individuals should only be counted once. If in doubt, give the most likely number and specify in the observation comment field below.
 
-How old were the polar bear cubs: Suggest the age. It gives us valuable information about litters, survival rate etc.
+**How old were the polar bear cubs:** Guess the age. It gives us valuable information about litters, survival rate etc.
 
-In what condition were the poslar bear(s): Suggest a number from 1 to 5 where 5 is very fat and 1 is very skinny.
+**In what condition were the poslar bear(s):** Suggest a number from 1 to 5 where 5 is very fat and 1 is very skinny.
 
-Total number: Summarize the number of individuals you saw.
+**Total number:** Summarize the number of individuals you saw.
 
-Observation comment: Explain what you saw in your own words. If you saw several polar bear females with cubs please describe how many cubs belonges to each mother, f.ex. "one female with two cubs, another with one". It tells us more about the size of litters.
+**Observation comment:** Explain what you saw in your own words. If you saw several polar bear females with cubs please describe how many cubs belonges to each mother, f.ex. "one female with two cubs, another with one". It tells us more about the size of litters.
 
-Time/location
-Observation date: The date you observed the mammal.
+##Time/location
+**Observation date:** The date you observed the mammal.
 
-Latitude and longitude: We prefer these as decimal degrees to have a common reference to plot the locations on a map automatically. Thus we strive to avoid degrees, minutes and seconds. If you have data with these measurements, we hope that you will convert the measurements by means of converter, f.ex. https://www.fcc.gov/media/radio/dms-decimal
+**Latitude and longitude:** We prefer these as decimal degrees to have a common reference to plot the locations on a map automatically. Thus we strive to avoid degrees, minutes and seconds. If you have data with these measurements, we hope that you will convert the measurements by means of converter, f.ex. https://www.fcc.gov/media/radio/dms-decimal
 
-Placename: If you are unsure of the name, Svalbard placenames (http://stadnamn.npolar.no/stadnamn?lang=en) or TopoSvalbard (http://toposvalbard.npolar.no) can be used for name search. Anyway, if you don't have a placename the gps coordinates are the most important.
+**Placename:** If you are unsure of the name, Svalbard placenames (http://stadnamn.npolar.no/stadnamn?lang=en) or TopoSvalbard (http://toposvalbard.npolar.no) can be used for name search. Anyway, if you don't have a placename the gps coordinates are the most important.
 
-Place comment: Please describe in your own words where it was, especially if it is a larger area. If you saw a whale from shore it is nice to know for us that you used shore coordinates.
+**Place comment:** Please describe in your own words where it was, especially if it is a larger area. If you saw a whale from shore it is nice to know for us that you used shore coordinates.
 
-Upload photo
+##Upload photo
 Images are great, especially if you have seen many individuals and have problems counting or if you are unsure of a species/have done an unusual observation. Here you can upload observation images. Remember to name the photographer if is is not you.
 
-Excel file
+##Excel file
 If an observation is stem from an Excel sheet, you can view the name of the schema and file size here.
 
 It time being you may not upload Excelfiles yourself, but you can send these by email to mms-contact@npolar.no. If you have got feedback or comments, please also submit these by email rather than using the Excel sheet. The Excel sheets are mainly read by computers.
 
-Submit
+##Submit
 Submit the observation: Set to "yes" if you have finished the observation form and are ready to submit. When you have set it to "yes" and saved, you can no longer change the observation information (and it will disappear from the user search).
 
-Show/overview
+##Show/overview
 From your search homepage you may search for all observations that are not yet submitted. By choosing an observation, you can see all your written information.
 
 You can also see the same information by selecting the id in the headline when you are editing the form.
