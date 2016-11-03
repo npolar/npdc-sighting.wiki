@@ -5,7 +5,7 @@ Velkommen til wiki for observasjonsdatabasen for marine sjøpattedyr på Svalbar
 [Login](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#login)/[Logge inn](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#logge-inn)<br />
 [Language](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#language)/[Språk](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#språk)<br />
 [Get started](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#get-started)/[Komme igang](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#komme-igang)<br />
-[Kontakt](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#kontakt)/[Contact](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#contact)
+[Contact](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#contact)/[Kontakt](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#kontakt)<br />
 
 [Tabs](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#tabs)/[Faner](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#faner)<br />
 - [Travel/trip](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#traveltrip)/[Reise/Tur](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#reisetur) <br />
