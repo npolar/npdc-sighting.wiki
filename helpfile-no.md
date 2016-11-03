@@ -71,3 +71,7 @@ Se resultat/oversikt
 Ifra hjemmesiden din kan du søke på alle undersøkelser som ikke er sendt inn. Ved å velge en observasjon, kan du se alle opplysningene du har lagt inn om denne.
 
 Du kan også se samme informasjon ved å velge id'en i overskriften når du er inne og endrer i skjemaet.
+
+#Kontakt
+Send epost til  hvis du har problemer eller spørsmål/tilbakemeldinger.
+<a href="mailto:mms@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Marine Mammal Sighting Norsk Polarinstitutt</a> 
