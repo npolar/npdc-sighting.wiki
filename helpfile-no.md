@@ -1,3 +1,4 @@
+#Bakgrunn
 #Logge inn
 For å legge inn en ny observasjon i databasen eller for å editere en kladd, starter du med å logge inn på https://data.npolar.no/sighting. Bruk "brukermeny" knappen i øvre høyre hjørne (se bilde nedenfor). Hvis du ikke har konto på data.npolar.no velger du "brukermeny" ikonet og skriver inn e-post adressen din og velger "email code"-knappen. Du skal da motta en e-post med et engangspassord og en lenke slik at du kan sette passordet ditt. Hvis du husker loginnavn men har glemt passordet kan du også bruke "email code"-knappen. For å kontrollere om du virkelig er logget inn kan du holde muspeker over "Brukermeny"-knappen. Hvis du er logget inn vil du se ditt navn istedet for "Brukermeny". Du kan bytte mellom faner uten å lagre, men du bør lagre ifra tid til annen for å unngå tap.
 
