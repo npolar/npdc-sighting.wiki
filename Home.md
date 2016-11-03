@@ -2,17 +2,16 @@ Welcome to the Marine Mammal Sighting wiki/ <br />
 Velkommen til wiki for observasjonsdatabasen for marine sjøpattedyr på Svalbard
 
 
-[Background](https://github.com/npolar/npdc-expedition/wiki/helpfile#Background)<br />
-[Login](https://github.com/npolar/npdc-expedition/wiki/helpfile#login)<br />
-[Language](https://github.com/npolar/npdc-expedition/wiki/helpfile#language)<br />
-[Get started](https://github.com/npolar/npdc-expedition/wiki/helpfile#get-started)<br />
+[Bakgrunn](https://github.com/npolar/npdc-sighting/wiki/helpfile#bakgrunn)<br />
+[Loge inn](https://github.com/npolar/npdc-sighting/wiki/helpfile#logge-inn)<br />
+[Språk](https://github.com/npolar/npdc-sighting/wiki/helpfile#språk)<br />
+[Komme igang](https://github.com/npolar/npdc-sighting/wiki/helpfile#komme-igang)<br />
 
-[Tabs:](https://github.com/npolar/npdc-expedition/wiki/helpfile#tabs)
-- [Core](https://github.com/npolar/npdc-expedition/wiki/helpfile#core) <br />
-- [People](https://github.com/npolar/npdc-expedition/wiki/helpfile#people) <br />
-- [Groups](https://github.com/npolar/npdc-expedition/wiki/helpfile#groups) <br />
-- [Links](https://github.com/npolar/npdc-expedition/wiki/helpfile#links) <br />
-- [Edits](https://github.com/npolar/npdc-expedition/wiki/helpfile#edits) <br />
-- [Contact](https://github.com/npolar/npdc-expedition/wiki/helpfile#contact)
-
-
+[Faner:](https://github.com/npolar/npdc-sighting/wiki/helpfile#faner)
+- [Reise/Tur](https://github.com/npolar/npdc-sighting/wiki/helpfile#reise/tur) <br />
+- [Observasjon](https://github.com/npolar/npdc-sighting/wiki/helpfile#observasjon) <br />
+- [Tid/lokasjon](https://github.com/npolar/npdc-sighting/wiki/helpfile#tid/lokasjon) <br />
+- [Bildeopplasting](https://github.com/npolar/npdc-sighting/wiki/helpfile#bildeopplasting) <br />
+- [Excelfil](https://github.com/npolar/npdc-sighting/wiki/helpfile#excelfil) <br />
+- [Send inn](https://github.com/npolar/npdc-sighting/wiki/helpfile#send-inn) <br />
+- [Kontakt](https://github.com/npolar/npdc-sighting/wiki/helpfile#kontakt)
