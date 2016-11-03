@@ -1,7 +1,7 @@
-##Logge inn
+#Logge inn
 For å legge inn en ny observasjon i databasen eller for å editere en kladd, starter du med å logge inn på https://data.npolar.no/sighting. Bruk "brukermeny" knappen i øvre høyre hjørne (se bilde nedenfor). Hvis du ikke har konto på data.npolar.no velger du "brukermeny" ikonet og skriver inn e-post adressen din og velger "email code"-knappen. Du skal da motta en e-post med et engangspassord og en lenke slik at du kan sette passordet ditt. Hvis du husker loginnavn men har glemt passordet kan du også bruke "email code"-knappen. For å kontrollere om du virkelig er logget inn kan du holde muspeker over "Brukermeny"-knappen. Hvis du er logget inn vil du se ditt navn istedet for "Brukermeny". Du kan bytte mellom faner uten å lagre, men du bør lagre ifra tid til annen for å unngå tap.
 
-Språk
+#Språk
 Vi prøver å holde databasen engelskspråklig, men hvis du ønsker norske tekster kan du velge "Brukermeny" og velge "English" nederst på menyen. Du kan så velge å skifte til norsk tekst.
 
 For å endre en eksisterende observasjon som ikke er sendt inn, velg observasjonen fra søkelista og så "Edit", den grønne knappen til høyre med et blyant-symbol. Når du er inne på skjemaet kan du lagre ved å bruke den grønne "Save"-knappen til høyre med diskett symbol.
@@ -11,9 +11,9 @@ Du kan hoppe mellom faner uten å måtte lagre, men av og til bør du lagre for 
 Under den siste fanen "send inn" vil observasjonen forsvinne når du setter "send inn observasjon"  til "ja" og lagrer.
 Når observasjonen er sendt vil du ikke kunne endre informasjonen lengre. Hvis du ønsker å legge til eller endre må du sende en epost til mms@npolar.no.
 
-Faner:
+#Faner:
 
-Reise/Tur
+##Reise/Tur
 Observatørs navn: Oppgi navn på den/de som gjorde observasjonen.
 
 Observatørs organisasjon: Organisasjonen du jobbet for da du gjorde observasjonen, ev ikke fyll ut hvis du gjorde observasjonen som privatperson.
@@ -29,7 +29,7 @@ Start- og sluttdato: Til ekspedisjonen, cruiset, turen el.l.
 Lenke til NPs ekspedisjonsdatabase: Fylles bare ut for ansatte fra Norsk Polarinstitutt. Ekspedisjonsdatabasen finnes under https://data.npolar.no/expedition/
 
 
-Observasjon
+##Observasjon
 Art: Velg blant artene fra lista. Så du en hval, men ikke vet hvilken art det er, kan du velge hval(uspesifisert) eller tilsvarende sel(uspesifisert).
 
 Hvis du så et dyr som ikke står på lista, velg "annen art" og spesifiser i feltet under.
@@ -47,7 +47,7 @@ Totalt antall: Her summerer du antall individer du har sett.
 Kommentar til observasjonen: Her kan du utdype hva du så med fritekst. Har du sett flere isbjørnbinner med unger er det fint å spesifisere hvor mange unger som tilhørte den enkelt binna, f.eks. "ei binne med to unger og ei med en". Det forteller oss noe om hvor store ungekullene er.
 
 
-Tid/lokasjon
+##Tid/lokasjon
 Observasjonsdato: Dagen du observerte pattedyret.
 
 Breddegrad og lengdegrad: Vi foretrekker disse som desimalgrader for å ha en felles refereranse til å kunne plotte lokasjonene på kart automatisk. Derfor ønsker vi å unngå å bruke grader, minutter og sekunder. Hvis du har data med slike målinger, håper vi at du kan konvertere målingene vha oversetter f.eks. https://www.fcc.gov/media/radio/dms-decimal.
@@ -59,12 +59,12 @@ Kommentar til observasjon: Her kan du skrive mer utfyllende om hvor det var, sæ
 Bildeopplasting
 Det er veldig fint med bilder, særlig hvis du har sett mange individer og har problemer med å telle eller hvis du er usikker på art/en uvanlig observasjon. Her kan du laste opp bilder tilknyttet observasjonen. Husk å navngi fotograf hvis det ikke er deg.
 
-Excelfil
+##Excelfil
 Hvis en observasjon er hentet inn fra et excel skjema, kan du se navn på skjemaet og filstørrelse her.
 
 Foreløpig kan du ikke laste opp Excelfiler selv, men du kan sende disse på epost til mms-contact@npolar.no. Har du tilbakemeldinger eller kommentarer, send også disse på e-post heller enn å bruke excelskjemaet. Excelskjemaene leses i utgangspunktet maskinelt.
 
-Send inn
+##Send inn
 Send inn observasjonen: Sett denne til "ja" hvis skjemaet er ferdig utfylt og kan sendes inn. Når du har gjort dette og lagret, kan du ikke lengre endre observasjonsinformasjonen (og den vil ikke lengre bli synlig i brukergrensesnittet).
 
 Se resultat/oversikt
