@@ -11,7 +11,7 @@ Velkommen til wiki for observasjonsdatabasen for marine sjøpattedyr på Svalbar
 - [Travel/trip](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#traveltrip)/[Reise/Tur](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#reisetur) <br />
 - [Observation](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#observation)/[Observasjon](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#observasjon) <br />
 - [Time/location](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#timelocation)/[Tid/lokasjon](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#tidlokasjon) <br />
-- [Photo upload](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#photo-upload)/[Tid/lokasjon](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#tidlokasjon) <br />
+- [Photo upload](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#photo-upload)/[Bildeopplasting](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#bildeopplasting) <br />
 - [Excelfile](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#excel-file) /[Excelfil](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#excelfil)  <br />
 - [Submit](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#submit)/ [Send inn](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#send-inn) <br />
 
