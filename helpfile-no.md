@@ -74,4 +74,4 @@ Du kan også se samme informasjon ved å velge id'en i overskriften når du er i
 
 #Kontakt
 Send epost til <a href="mailto:mms@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Marine Mammal Sighting Norsk Polarinstitutt</a> 
- hvis du har problemer eller spørsmål/tilbakemeldinger.
+ hvis du har spørsmål eller tilbakemeldinger.
