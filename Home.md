@@ -3,7 +3,7 @@ Velkommen til wiki for observasjonsdatabasen for marine sjøpattedyr på Svalbar
 
 
 [Bakgrunn](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#bakgrunn)<br />
-[Logee inn](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#logge-inn)<br />
+[Logge inn](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#logge-inn)<br />
 [Språk](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#språk)<br />
 [Komme igang](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#komme-igang)<br />
 
