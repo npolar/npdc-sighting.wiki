@@ -11,6 +11,8 @@ Du kan hoppe mellom faner uten å måtte lagre, men av og til bør du lagre for 
 Under den siste fanen "send inn" vil observasjonen forsvinne når du setter "send inn observasjon"  til "ja" og lagrer.
 Når observasjonen er sendt vil du ikke kunne endre informasjonen lengre. Hvis du ønsker å legge til eller endre må du sende en epost til mms@npolar.no.
 
+#Komme igang
+
 #Faner:
 
 ##Reise/Tur
