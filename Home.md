@@ -6,6 +6,7 @@ Velkommen til wiki for observasjonsdatabasen for marine sjøpattedyr på Svalbar
 [Logge inn](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#logge-inn)<br />
 [Språk](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#språk)<br />
 [Komme igang](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#komme-igang)<br />
+[Kontakt](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#kontakt)
 
 [Faner:](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#faner)
 - [Reise/Tur](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#reisetur) <br />
@@ -14,4 +15,4 @@ Velkommen til wiki for observasjonsdatabasen for marine sjøpattedyr på Svalbar
 - [Bildeopplasting](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#bildeopplasting) <br />
 - [Excelfil](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#excelfil) <br />
 - [Send inn](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#send-inn) <br />
-- [Kontakt](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#kontakt)
+
