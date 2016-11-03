@@ -1,7 +1,7 @@
 Welcome to the Marine Mammal Sighting wiki/ <br />
 Velkommen til wiki for observasjonsdatabasen for marine sjøpattedyr på Svalbard
 
-[Background](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#Background)/[Bakgrunn](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#bakgrunn)<br />
+[Background](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#Background) / [Bakgrunn](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#bakgrunn)<br />
 [Login](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#login)/[Logge inn](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#logge-inn)<br />
 [Language](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#language)/[Språk](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#språk)<br />
 [Get started](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#get-started)/[Komme igang](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#komme-igang)<br />
