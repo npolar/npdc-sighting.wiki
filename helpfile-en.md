@@ -23,7 +23,7 @@ From your search homepage you may search for all observations that are not yet s
 You can also see the same information by selecting the id in the headline when you are editing the form.
 
 
-#Tabs:
+#Tabs
 
 ##Travel/Trip
 **Observer's name:**
