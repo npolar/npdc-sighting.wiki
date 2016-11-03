@@ -59,7 +59,7 @@ Stedsnavn:  Er du usikker på navnet, kan du søke på Stadnamn i norske polarom
 
 Kommentar til observasjon: Her kan du skrive mer utfyllende om hvor det var, særlig hvis det er et større område. Om du så en hval fra land er det fint om du skriver at det er koord til utkikkspunktet.
 
-Bildeopplasting
+##Bildeopplasting
 Det er veldig fint med bilder, særlig hvis du har sett mange individer og har problemer med å telle eller hvis du er usikker på art/en uvanlig observasjon. Her kan du laste opp bilder tilknyttet observasjonen. Husk å navngi fotograf hvis det ikke er deg.
 
 ##Excelfil
