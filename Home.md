@@ -1,4 +1,4 @@
-Welcome to the Marine Mammal Sighting wiki/
+Welcome to the Marine Mammal Sighting wiki/ <br />
 Velkommen til wiki for observasjonsdatabasen for marine sjøpattedyr på Svalbard
 
 
