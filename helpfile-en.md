@@ -18,6 +18,10 @@ You can switch between tabs as you wish without saving, but you should save from
 
 On the last tab "Submit" when you set "Submit the observation" to "yes" and save, the observation will disappear from the search list. Once the observation is submitted you will not be able to change the information anymore. If you wish to add anything, contact mms@npolar.no.
 
+From your search homepage you may search for all observations that are not yet submitted. By choosing an observation, you can see all your written information.
+
+You can also see the same information by selecting the id in the headline when you are editing the form.
+
 
 #Tabs:
 
@@ -74,7 +78,4 @@ It time being you may not upload Excelfiles yourself, but you can send these by 
 ##Submit
 Submit the observation: Set to "yes" if you have finished the observation form and are ready to submit. When you have set it to "yes" and saved, you can no longer change the observation information (and it will disappear from the user search).
 
-##Show/overview
-From your search homepage you may search for all observations that are not yet submitted. By choosing an observation, you can see all your written information.
-
-You can also see the same information by selecting the id in the headline when you are editing the form.
+##Contact
