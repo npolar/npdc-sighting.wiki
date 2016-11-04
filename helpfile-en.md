@@ -1,5 +1,5 @@
 #Background
-Marine Mammal Sightings (MMS) is a database where people report their observations of marine mammals in Svalbard to the Norwegian Polar Institute. Thus, if you are spending time in Svalbard, or planning to do so, we hope you'll consider sending your observations of marine mammals to us. The Norwegian Polar Institute thanks the cruise tourist guides and others who have reported their observations over the previous years. We hope you will continue reporting, and look forward to our future collaboration!
+Marine Mammal Sightings (MMS) is a database where people report their observations of Svalbard marine mammals to the Norwegian Polar Institute. Thus, if you are spending time in Svalbard, or planning to do so, we hope you'll consider sending your observations of marine mammals to us. The Norwegian Polar Institute thanks the cruise tourist guides and others who have reported their observations over the previous years. We hope you will continue reporting, and look forward to our future collaboration!
 
 #Login
 To enter a new observation in the database or to edit a draft entry, start by logging in to [[https://data.npolar.no/sighting ]]. Use the "user menu" button located in the upper right corner (se picture below). 
