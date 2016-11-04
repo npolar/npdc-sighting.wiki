@@ -56,48 +56,57 @@ Under den siste fanen "send inn" vil observasjonen forsvinne når du setter "sen
 
 
 ##Observasjon
-Art: Velg blant artene fra lista. Så du en hval, men ikke vet hvilken art det er, kan du velge hval(uspesifisert) eller tilsvarende sel(uspesifisert).
+**Art:** Velg blant artene fra lista. Så du en hval, men ikke vet hvilken art det er, kan du velge hval(uspesifisert) eller tilsvarende sel(uspesifisert).
 
-Hvis du så et dyr som ikke står på lista, velg "annen art" og spesifiser i feltet under.
+**Hvis 'annen art' er valgt, si noe om art:** Hvis du så et dyr som ikke står på lista over arter, velg "annen art" og spesifiser her hvilket dyr du tror det var.
 
-Habitat: Hvor så du dyret - var det på land, i vannet, på is eller annet?
+**Habitat:** Hvor så du dyret - var det på land, i vannet, på is eller annet?
 
-Antall voksne hanner, hunner og voksne av ukjent kjønn - oppgi antallet så nøyaktig som mulig. Det samme for unge voksne eller antall unger. Individene skal kun telles en gang. Er du i tvil, angir du det mest sannsynlige og utdyper i kommentarfeltet nederst.
+**Antall voksne hanner:** Oppgi antallet så nøyaktig som mulig. Individene skal kun telles en gang. Er du i tvil, angir du det mest sannsynlige og utdyper i kommentarfeltet nederst.
 
-Hvor gamle var isbjørnungene: Her anslår du alder på ungene. Det gir oss verdifull informasjon om ungekull som vokser opp, har overlevd osv.
+**Antall voksne hunner:** Oppgi antallet så nøyaktig som mulig. Individene skal kun telles en gang. Er du i tvil, angir du det mest sannsynlige og utdyper i kommentarfeltet nederst.
 
-I hvilken kondisjon var isbjørnen(e): Oppgi et tall ifra 1 til 5, der 5 er svært feit og 1 er radmager.
+**Antall voksne av ukjent kjønn:** Er du i tvil om kjønn, men vet det er voksne individer, skriver du antallet her.
+Ev kan du utdype i kommentarfeltet nederst.
 
-Totalt antall: Her summerer du antall individer du har sett.
+**Unge voksne som ikke er inkludert tidligere:** Ser invidvidene ut som unge voksne, skriver du antallet her. Ikke at med individer som er nedskrevet tidligere.
 
-Kommentar til observasjonen: Her kan du utdype hva du så med fritekst. Har du sett flere isbjørnbinner med unger er det fint å spesifisere hvor mange unger som tilhørte den enkelt binna, f.eks. "ei binne med to unger og ei med en". Det forteller oss noe om hvor store ungekullene er.
+**Antall unger:** Skriv ned antallet unger du så. 
+
+**Hvor gamle var isbjørnungene:** Her anslår du alder på ungene. Det gir oss verdifull informasjon om ungekull størrelse, hvor mange som vokser opp, har overlevd osv.
+
+**I hvilken kondisjon var isbjørnen(e):** Oppgi et tall ifra 1 til 5, der 5 er svært feit og 1 er radmager.
+
+**Så du et isbjørnhi?** Hvis du så et isbjørnhi, sett denne til ja.
+
+**Antall uidentifiserte:** Hvis du er usikker på kjønn og alder kan du notere individer du er usikker på her.
+
+**Totalt antall:** Her summerer du antall individer du har sett.
+
+**Kommentar til observasjon:** Her kan du utdype hva du så med fritekst. Har du sett flere isbjørnbinner med unger er det fint å spesifisere hvor mange unger som tilhørte den enkelt binna, f.eks. "ei binne med to unger og ei med en". Det forteller oss noe om hvor store ungekullene er.
 
 
 ##Tid/lokasjon
-Observasjonsdato: Dagen du observerte pattedyret.
+**Observasjonsdato:** Dagen du observerte pattedyret.
 
-Breddegrad og lengdegrad: Vi foretrekker disse som desimalgrader for å ha en felles refereranse til å kunne plotte lokasjonene på kart automatisk. Derfor ønsker vi å unngå å bruke grader, minutter og sekunder. Hvis du har data med slike målinger, håper vi at du kan konvertere målingene vha oversetter f.eks. https://www.fcc.gov/media/radio/dms-decimal.
+**Breddegrad:** Vi ønsker breddegrad i desimalgrader for å ha en felles refereranse til å plotte lokasjonene på kart maskinelt. Derfor ønsker vi å unngå å bruke grader, minutter og sekunder. Hvis du har data med slike målinger, håper vi at du er villig til å konvertere målingene vha oversetter f.eks. https://www.fcc.gov/media/radio/dms-decimal.
 
-Stedsnavn:  Er du usikker på navnet, kan du søke på Stadnamn i norske polarområde (http://stadnamn.npolar.no/stadnamn) eller bruke TopoSvalbard (http://toposvalbard.npolar.no) for å finne ut hva området heter. Har du ikke stedsnavn, er uansett gps posisjon det viktigste.
+**Lengdegrad:** Vi ønsker lengdegrad i desimalgrader for å ha en felles refereranse til å plotte lokasjonene på kart maskinelt. Derfor ønsker vi å unngå å bruke grader, minutter og sekunder. Hvis du har data med slike målinger, håper vi at du er villig til å konvertere målingene vha oversetter f.eks. https://www.fcc.gov/media/radio/dms-decimal.
 
-Kommentar til observasjon: Her kan du skrive mer utfyllende om hvor det var, særlig hvis det er et større område. Om du så en hval fra land er det fint om du skriver at det er koord til utkikkspunktet.
+**Stedsnavn:**  Er du usikker på navnet, kan du søke på Stadnamn i norske polarområde (http://stadnamn.npolar.no/stadnamn) eller bruke TopoSvalbard (http://toposvalbard.npolar.no) for å finne ut hva området heter. Har du ikke stedsnavn, er GPS posisjon uansett det viktigste.
+
+**Kommentar til sted: Her kan du skrive mer utfyllende om hvor det var, særlig hvis det er et større område. Om du så en hval fra land er det fint om du skriver at det er koord til utkikkspunktet.
 
 ##Bildeopplasting
-Det er veldig fint med bilder, særlig hvis du har sett mange individer og har problemer med å telle eller hvis du er usikker på art/en uvanlig observasjon. Her kan du laste opp bilder tilknyttet observasjonen. Husk å navngi fotograf hvis det ikke er deg.
+Det er veldig fint med bilder, særlig hvis du har sett mange individer og har problemer med å telle, hvis du er usikker på art eller en uvanlig observasjon. Her kan du laste opp bilder tilknyttet observasjonen. Husk å navngi fotograf hvis det ikke er deg.
 
 ##Excelfil
-Hvis en observasjon er hentet inn fra et excel skjema, kan du se navn på skjemaet og filstørrelse her.
+Hvis en observasjon er hentet inn fra et excel skjema, kan du se navn på skjemaet og filstørrelse her. Her trenger du ikke skrive inn noe.
 
-Foreløpig kan du ikke laste opp Excelfiler selv, men du kan sende disse på epost til mms-contact@npolar.no. Har du tilbakemeldinger eller kommentarer, send også disse på e-post heller enn å bruke excelskjemaet. Excelskjemaene leses i utgangspunktet maskinelt.
+Foreløpig kan du ikke laste opp Excelfiler selv, men vi håper du sender disse på [epost til oss](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#kontakt). Har du tilbakemeldinger eller kommentarer, send også disse på epost heller enn å bruke excelskjemaet. Excelskjemaene leses i utgangspunktet maskinelt.
 
 ##Send inn
-Send inn observasjonen: Sett denne til "ja" hvis skjemaet er ferdig utfylt og kan sendes inn. Når du har gjort dette og lagret, kan du ikke lengre endre observasjonsinformasjonen (og den vil ikke lengre bli synlig i brukergrensesnittet).
-
-Se resultat/oversikt
-Ifra hjemmesiden din kan du søke på alle undersøkelser som ikke er sendt inn. Ved å velge en observasjon, kan du se alle opplysningene du har lagt inn om denne.
-
-Du kan også se samme informasjon ved å velge id'en i overskriften når du er inne og endrer i skjemaet.
+**Send inn observasjonen:** Sett denne til "ja" hvis skjemaet er ferdig utfylt og kan sendes inn. Når du har gjort dette og lagret, kan du ikke lengre endre observasjonsinformasjonen (og den vil ikke lengre bli synlig i brukergrensesnittet).
 
 #Kontakt
-Send epost til <a href="mailto:mms@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Marine Mammal Sighting Norsk Polarinstitutt</a> 
- hvis du har spørsmål eller tilbakemeldinger.
+Send epost til <a href="mailto:mms@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Marine Mammal Sighting Norsk Polarinstitutt</a> hvis du har spørsmål eller tilbakemeldinger.
