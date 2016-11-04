@@ -36,17 +36,17 @@ Under den siste fanen "send inn" vil observasjonen forsvinne når du setter "sen
 #Faner:
 
 ##Reise/Tur
-**Observatørs navn:** Oppgi navn på den/de som gjorde observasjonen.
+**Observatørs navn:** Navn på observatør.
 
-**Observatørs organisasjon:** Organisasjonen du jobbet for da du gjorde observasjonen, ev la stå tom hvis du gjorde observasjonen som privatperson.
+**Observatørs organisasjon:** Organisasjonen observatør jobbet for, ev la stå tom hvis observasjonen ble gjort som privatperson.
 
 **Kontaktinformasjon:** Vi vil gjerne ha adresse (alternativt telefonnummer) så vi kan kontakte deg angående observasjonen.
 
-**Epost adresse til den som rapporterer hendelsen:** Epost adressen fylles ut automatisk med innloggingsadressen. endre hvis dette ikke er rett.
+**Epost adresse til den som rapporterer hendelsen:** Epost adressen fylles ut automatisk med innloggingsadressen. Endre hvis dette er feil.
 
 **Plattform:** Mange observasjoner blir gjort ifra skip, men også med andre transportmiddel.
 
-**Kommentar til plattform -navn på skip etc:** Som oftest skipsnavn, men også andre platformer kan ha et navn.
+**Kommentar til plattform -navn på skip etc:** Som oftest skipsnavn, men også andre plattformer kan ha et navn.
 
 **Startdato, tur/ekspedisjon:** Dagen da ekspedisjonen, cruiset, turen el.l. begynte.
 
@@ -69,11 +69,11 @@ Under den siste fanen "send inn" vil observasjonen forsvinne når du setter "sen
 **Antall voksne av ukjent kjønn:** Er du i tvil om kjønn, men vet det er voksne individer, skriver du antallet her.
 Ev kan du utdype i kommentarfeltet nederst.
 
-**Unge voksne som ikke er inkludert tidligere:** Ser invidvidene ut som unge voksne, skriver du antallet her. Ikke at med individer som er nedskrevet tidligere.
+**Unge voksne som ikke er inkludert tidligere:** Ser individene ut som unge voksne, skriver du antallet her. Ikke ta med individer som er tatt med tidligere.
 
 **Antall unger:** Skriv ned antallet unger du så. 
 
-**Hvor gamle var isbjørnungene:** Her anslår du alder på ungene. Det gir oss verdifull informasjon om ungekull størrelse, hvor mange som vokser opp, har overlevd osv.
+**Hvor gamle var isbjørnungene:** Her anslår du alder på ungene. Det gir oss verdifull informasjon om ungekull størrelse, hvor mange som vokser opp, overlevelsesrate osv.
 
 **I hvilken kondisjon var isbjørnen(e):** Oppgi et tall ifra 1 til 5, der 5 er svært feit og 1 er radmager.
 
@@ -95,18 +95,18 @@ Ev kan du utdype i kommentarfeltet nederst.
 
 **Stedsnavn:**  Er du usikker på navnet, kan du søke på Stadnamn i norske polarområde (http://stadnamn.npolar.no/stadnamn) eller bruke TopoSvalbard (http://toposvalbard.npolar.no) for å finne ut hva området heter. Har du ikke stedsnavn, er GPS posisjon uansett det viktigste.
 
-**Kommentar til sted: Her kan du skrive mer utfyllende om hvor det var, særlig hvis det er et større område. Om du så en hval fra land er det fint om du skriver at det er koord til utkikkspunktet.
+**Kommentar til sted: Her kan du skrive mer utfyllende om hvor det var, særlig hvis det er et større område. Om du så en hval fra land er det fint om du skriver at det er koordinatene til utkikkspunktet.
 
 ##Bildeopplasting
-Det er veldig fint med bilder, særlig hvis du har sett mange individer og har problemer med å telle, hvis du er usikker på art eller en uvanlig observasjon. Her kan du laste opp bilder tilknyttet observasjonen. Husk å navngi fotograf hvis det ikke er deg.
+Det er veldig fint med bilder, særlig hvis du har sett mange individer og har problemer med å telle, hvis du er usikker på art eller det er en uvanlig observasjon. Her kan du laste opp bilder tilknyttet observasjonen. Navngi fotograf hvis det ikke er deg.
 
 ##Excelfil
 Hvis en observasjon er hentet inn fra et excel skjema, kan du se navn på skjemaet og filstørrelse her. Her trenger du ikke skrive inn noe.
 
-Foreløpig kan du ikke laste opp Excelfiler selv, men vi håper du sender disse på [epost til oss](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#kontakt). Har du tilbakemeldinger eller kommentarer, send også disse på epost heller enn å bruke excelskjemaet. Excelskjemaene leses i utgangspunktet maskinelt.
+Foreløpig kan du ikke laste opp Excelfiler selv, men vi håper du sender disse på [epost til oss](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#kontakt). Har du tilbakemeldinger eller kommentarer, send også disse på epost heller enn å bruke excelskjemaet. Excelskjemaene er til maskinell lesning.
 
 ##Send inn
-**Send inn observasjonen:** Sett denne til "ja" hvis skjemaet er ferdig utfylt og kan sendes inn. Når du har gjort dette og lagret, kan du ikke lengre endre observasjonsinformasjonen (og den vil ikke lengre bli synlig i brukergrensesnittet).
+**Send inn observasjonen:** Sett denne til "ja" hvis skjemaet er ferdig utfylt og kan sendes inn. Når du har gjort dette og lagret, kan du ikke lengre endre informasjonen (og den vil ikke lengre bli synlig i brukergrensesnittet).
 
 #Kontakt
 Send epost til <a href="mailto:mms@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">Marine Mammal Sighting Norsk Polarinstitutt</a> hvis du har spørsmål eller tilbakemeldinger.
