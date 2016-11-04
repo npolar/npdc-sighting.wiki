@@ -19,7 +19,7 @@ Choose "Your observations" from the home page menu. To enter a new observation, 
 
 [[https://github.com/npolar/npdc-sighting/blob/master/docs/img/new.png |alt="Add new entry"]]
 
-From your search homepage you may search for all observations that are not yet submitted. By choosing an observation, you can see all your written information.Choose "Edit”, the green button in the right corner with a pencil-icon to change/update the information. You can also see the a summary of the information by selecting the id in the headline when you are editing the form.
+From your search homepage you may search for all observations that are not yet submitted. By choosing an observation, you can see all your written information. Choose "Edit”, the green button in the right corner with a pencil-icon to change/update the information. You can also see the a summary of the information by selecting the id in the headline when you are editing the form.
 
 
 [[https://github.com/npolar/npdc-sighting/blob/master/docs/img/edit.png |alt="Edit an entry"]]
