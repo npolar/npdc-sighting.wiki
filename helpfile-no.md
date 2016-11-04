@@ -95,7 +95,7 @@ Ev kan du utdype i kommentarfeltet nederst.
 
 **Stedsnavn:**  Er du usikker på navnet, kan du søke på Stadnamn i norske polarområde (http://stadnamn.npolar.no/stadnamn) eller bruke TopoSvalbard (http://toposvalbard.npolar.no) for å finne ut hva området heter. Har du ikke stedsnavn, er GPS posisjon uansett det viktigste.
 
-**Kommentar til sted: Her kan du skrive mer utfyllende om hvor det var, særlig hvis det er et større område. Om du så en hval fra land er det fint om du skriver at det er koordinatene til utkikkspunktet.
+**Kommentar til sted:** Her kan du skrive mer utfyllende om hvor det var, særlig hvis det er et større område. Om du så en hval fra land er det fint om du skriver at det er koordinatene til utkikkspunktet.
 
 ##Bildeopplasting
 Det er veldig fint med bilder, særlig hvis du har sett mange individer og har problemer med å telle, hvis du er usikker på art eller det er en uvanlig observasjon. Her kan du laste opp bilder tilknyttet observasjonen. Navngi fotograf hvis det ikke er deg.
