@@ -7,26 +7,26 @@ To enter a new observation in the database or to edit a draft entry, start by lo
 
 If you do not have a data.npolar.no account, choose the "user menu" icon, write your e-mail address and choose the "email code"-button. You should then receive a one-time password and a link to update your password by email. If you know your login name but have forgotten your password, you can also use the button "email code". To see if you are really logged in, hover the mouse over the "user menu"-icon. If you are logged in, you will see your name instead of "user menu".
 
-If you do not see any green buttons to the right at all when you should be logged in and have chosen "sightings", you are either not logged in or something is wrong. By hovering over the "user menu" button, you should see your login name as a check. If you only see "User menu", try to log in again. If you still do not succeed, [contact us](https://github.com/npolar/npdc-sighting/wiki/helpfile#contact).
+If you do not see any green buttons to the right at all when you should be logged in and have chosen "MMS", you are either not logged in or something is wrong. By hovering over the "user menu" button, you should see your login name as a check. If you only see "User menu", try to log in again. If you still do not succeed, [contact us](https://github.com/npolar/npdc-sighting/wiki/helpfile#contact).
 
 #Language
 We are trying to keep the database in English, but if you want Norwegian texts, you can use "Usermenu" and select "English" at the bottom of the menu. Then you will be able to switch to Norwegian texts.
 
-[[https://github.com/npolar/npdc-expedition/blob/master/docs/img/language.png |alt="Change language"]]
+[[https://github.com/npolar/npdc-sighting/blob/master/docs/img/language.png |alt="Change language"]]
 
 #Get started
 Choose "Your observations" from the home page menu. To enter a new observation, choose "New", the green "+"-icon button in the top right corner (see screenshot below).
 
-[[https://github.com/npolar/npdc-expedition/blob/master/docs/img/new.png |alt="Add new entry"]]
+[[https://github.com/npolar/npdc-sighting/blob/master/docs/img/new.png |alt="Add new entry"]]
 
 From your search homepage you may search for all observations that are not yet submitted. By choosing an observation, you can see all your written information.Choose "Edit”, the green button in the right corner with a pencil-icon to change/update the information. You can also see the a summary of the information by selecting the id in the headline when you are editing the form.
 
 
-[[https://github.com/npolar/npdc-expedition/blob/master/docs/img/edit.png |alt="Edit an entry"]]
+[[https://github.com/npolar/npdc-sighting/blob/master/docs/img/edit.png |alt="Edit an entry"]]
 
 When you are on the edit page, you can save your data by using the green "Save" button to the right with a disk symbol.
 
-[[https://github.com/npolar/npdc-expedition/blob/master/docs/img/save.png |alt="How to save"]]
+[[https://github.com/npolar/npdc-sighting/blob/master/docs/img/save.png |alt="How to save"]]
 
 You can switch between tabs as you wish without saving, but you should save from time to time not to loose data. After you have saved the information, the first tab page will appear again.
 
