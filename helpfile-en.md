@@ -1,7 +1,11 @@
 #Background
+Marine Mammal Sightings (MMS) is a database where people report their observations of marine mammals in Svalbard to the Norwegian Polar Institute. Thus, if you are spending time in Svalbard, or planning to do so, we hope you'll consider sending your observations of marine mammals to us. The Norwegian Polar Institute thanks the cruise tourist guides and others who have reported their observations over the previous years. We hope you will continue reporting, and look forward to our future collaboration!
 
 #Login
-To enter a new observation in the database or to edit a draft entry, start by logging in to https://data.npolar.no/sighting. Use the "user menu" button located in the upper right corner (se picture below) XXXXXXXXX. If you do not have a data.npolar.no account, choose the "user menu" icon, write your e-mail address and choose the "email code"-button. You should then receive a one-time password and a link to update your password by email. If you know your login name but have forgotten your password,
+To enter a new observation in the database or to edit a draft entry, start by logging in to [[https://data.npolar.no/sighting ]]. Use the "user menu" button located in the upper right corner (se picture below). 
+[[https://github.com/npolar/npdc-sighting/blob/master/docs/img/menu_buttons.png | alt="How to login"]]
+
+If you do not have a data.npolar.no account, choose the "user menu" icon, write your e-mail address and choose the "email code"-button. You should then receive a one-time password and a link to update your password by email. If you know your login name but have forgotten your password,
 you can also use the button "email code". To see if you are really logged in, hover the mouse over the "user menu"-icon. If you are logged in, you will see your name instead of "user menu".
 
 If you do not see any green buttons to the right at all when you should be logged in, you are either not logged in or something is wrong. By hovering over the "user menu" button, you should see your login name as a check. If you only see "User menu", try to log in again. If you still do not succeed, contact mms@npolar.no.
