@@ -36,19 +36,23 @@ Under den siste fanen "send inn" vil observasjonen forsvinne når du setter "sen
 #Faner:
 
 ##Reise/Tur
-Observatørs navn: Oppgi navn på den/de som gjorde observasjonen.
+**Observatørs navn:** Oppgi navn på den/de som gjorde observasjonen.
 
-Observatørs organisasjon: Organisasjonen du jobbet for da du gjorde observasjonen, ev ikke fyll ut hvis du gjorde observasjonen som privatperson.
+**Observatørs organisasjon:** Organisasjonen du jobbet for da du gjorde observasjonen, ev la stå tom hvis du gjorde observasjonen som privatperson.
 
-Kontaktinformasjon: Vi vil gjerne ha e-post adresse (alternativt telefonnr) så vi kan kontakte deg angående observasjonen.
+**Kontaktinformasjon:** Vi vil gjerne ha adresse (alternativt telefonnummer) så vi kan kontakte deg angående observasjonen.
 
-Plattform: Mange observasjoner blir gjort ifra skip, men også med andre transportmiddel.
+**Epost adresse til den som rapporterer hendelsen:** Epost adressen fylles ut automatisk med innloggingsadressen. endre hvis dette ikke er rett.
 
-Kommentar til platform: Som oftest skipsnavn.
+**Plattform:** Mange observasjoner blir gjort ifra skip, men også med andre transportmiddel.
 
-Start- og sluttdato: Til ekspedisjonen, cruiset, turen el.l.
+**Kommentar til plattform -navn på skip etc:** Som oftest skipsnavn, men også andre platformer kan ha et navn.
 
-Lenke til NPs ekspedisjonsdatabase: Fylles bare ut for ansatte fra Norsk Polarinstitutt. Ekspedisjonsdatabasen finnes under https://data.npolar.no/expedition/
+**Startdato, tur/ekspedisjon:** Dagen da ekspedisjonen, cruiset, turen el.l. begynte.
+
+**Sluttdato, tur/ekspedisjon:** Dagen da ekspedisjonen, cruiset, turen el.l. sluttet.
+
+**Lenke til NPs ekspedisjonsdatabase:** Fylles bare ut hvis du er ansatt på Norsk Polarinstitutt. Ekspedisjonsdatabasen finnes under https://data.npolar.no/expedition/
 
 
 ##Observasjon
