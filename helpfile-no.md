@@ -21,7 +21,7 @@ Velg "Dine observasjoner" fra hjemmesiden. For å skrive inn en ny observasjon v
 
 [[https://github.com/npolar/npdc-sighting/blob/master/docs/img/new.png |alt="Legg til ny observasjon"]]
 
-Fra søke hjemmesiden din kan du søke etter alle observasjoner du har som ikke er sendt inn enda. Ved å klikke på en observasjon får du opp all informasjon du har lagt inn. For å endre teksten velger du den grønne knappen med et blyant-ikon i øvre høyre hjørne. Du kan også få oversikt over hvilken tekst som er lagt inn ved å velge overskriften på observasjonen når du er inne for å endre tekst.
+Fra søkehjemmesiden din kan du finne alle observasjoner du har som ikke er sendt inn enda. Ved å klikke på en observasjon får du opp all informasjon du har lagt inn. For å endre teksten velger du den grønne knappen med et blyant-ikon i øvre høyre hjørne. Du kan også få oversikt over hvilken tekst som er lagt inn ved å velge overskriften på observasjonen når du er inne for å endre tekst.
 
 [[https://github.com/npolar/npdc-sighting/blob/master/docs/img/edit.png |alt="Endre en observasjon"]]
 
