@@ -1,18 +1,37 @@
 #Bakgrunn
+Marine Mammal Sightings (MMS) er et rapporteringsverktøy der folk kan melde inn observasjoner av marine sjøpattedyr på Svalbard til Norsk Polarinstitutt. Hvis du oppholder deg eller planlegger opphold i Svalbard-området, håper vi du kan ta deg tid til å registrere dine observasjoner av sjøpattedyr.
+
+Norsk Polarinstitutt takker alle cruiseguider og andre som har meldt inn sine sjøpattedyrobservasjoner fra Svalbard de siste årene. Vi håper dere fortsetter med dette, og ser frem til et fortsatt godt samarbeid!
+
 #Logge inn
-For å legge inn en ny observasjon i databasen eller for å editere en kladd, starter du med å logge inn på https://data.npolar.no/sighting. Bruk "brukermeny" knappen i øvre høyre hjørne (se bilde nedenfor). Hvis du ikke har konto på data.npolar.no velger du "brukermeny" ikonet og skriver inn e-post adressen din og velger "email code"-knappen. Du skal da motta en e-post med et engangspassord og en lenke slik at du kan sette passordet ditt. Hvis du husker loginnavn men har glemt passordet kan du også bruke "email code"-knappen. For å kontrollere om du virkelig er logget inn kan du holde muspeker over "Brukermeny"-knappen. Hvis du er logget inn vil du se ditt navn istedet for "Brukermeny". Du kan bytte mellom faner uten å lagre, men du bør lagre ifra tid til annen for å unngå tap.
+For å legge inn en ny observasjon i databasen eller for å editere en kladd, starter du med å logge inn på 
+[Norwegian Polar Institute Marine Mammal Sighting Database](https://data.npolar.no/sighting/?lang=no). Bruk "brukermeny" knappen i øvre høyre hjørne (se bilde nedenfor). 
+
+[[https://github.com/npolar/npdc-sighting/blob/master/docs/img/menu_buttons.png | alt="Innlogging"]]
+
+Hvis du ikke har konto på data.npolar.no velger du "brukermeny" ikonet og skriver inn e-post adressen din og velger "email code"-knappen. Du skal da motta en e-post med et engangspassord og en lenke slik at du kan sette passordet ditt. Hvis du husker loginnavn men har glemt passordet kan du også bruke "email code"-knappen. For å kontrollere om du virkelig er logget inn kan du holde muspeker over "Brukermeny"-knappen. Hvis du er logget inn vil du se ditt navn istedet for "Brukermeny". 
 
 #Språk
-Vi prøver å holde databasen engelskspråklig, men hvis du ønsker norske tekster kan du velge "Brukermeny" og velge "English" nederst på menyen. Du kan så velge å skifte til norsk tekst.
+Vi prøver å holde databasen engelskspråklig, men hvis du har engelske tekster og ønsker norske, kan du velge "Brukermeny" og velge "English" nederst på menyen. Du kan så skifte til norsk tekst.
 
-For å endre en eksisterende observasjon som ikke er sendt inn, velg observasjonen fra søkelista og så "Edit", den grønne knappen til høyre med et blyant-symbol. Når du er inne på skjemaet kan du lagre ved å bruke den grønne "Save"-knappen til høyre med diskett symbol.
-
-Du kan hoppe mellom faner uten å måtte lagre, men av og til bør du lagre for ikke å miste data. Etter at du har lagret informasjonen vil den første fanen bli vist igjen.
-
-Under den siste fanen "send inn" vil observasjonen forsvinne når du setter "send inn observasjon"  til "ja" og lagrer.
-Når observasjonen er sendt vil du ikke kunne endre informasjonen lengre. Hvis du ønsker å legge til eller endre må du sende en epost til mms@npolar.no.
+[[https://github.com/npolar/npdc-sighting/blob/master/docs/img/language.png |alt="Skifte språk"]]
 
 #Komme igang
+Velg "Dine observasjoner" fra hjemmesiden. For å skrive inn en ny observasjon velger du "Ny" som er den grønne "+"-knappen i øvre høyre hjørne (se bilde under).
+
+[[https://github.com/npolar/npdc-sighting/blob/master/docs/img/new.png |alt="Legg til ny observasjon"]]
+
+Fra søke hjemmesiden din kan du søke etter alle observasjoner du har som ikke er sendt inn enda. Ved å klikke på en observasjon får du opp all informasjon du har lagt inn. For å endre teksten velger du den grønne knappen med et blyant-ikon i øvre høyre hjørne. Du kan også få oversikt over hvilken tekst som er lagt inn ved å velge overskriften på observasjonen når du er inne for å endre tekst.
+
+[[https://github.com/npolar/npdc-sighting/blob/master/docs/img/edit.png |alt="Endre en observasjon"]]
+
+Når du er inne på skjemaet kan du lagre det ved å bruke den grønne "Save"-knappen til høyre med diskett symbol.
+
+[[https://github.com/npolar/npdc-sighting/blob/master/docs/img/save.png |alt="Lagring av en observasjon"]]
+
+Du kan hoppe mellom faner uten å måtte lagre, men fra tid til annen bør du lagre for ikke å miste data. Etter at du har lagret informasjonen vil den første fanen bli vist igjen.
+
+Under den siste fanen "send inn" vil observasjonen forsvinne når du setter "send inn observasjon"  til "ja" og lagrer. Når observasjonen er sendt vil du ikke kunne endre informasjonen lengre. Hvis du ønsker å legge til eller endre må du sende en [epost](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#contact).
 
 #Faner:
 
