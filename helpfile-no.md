@@ -31,7 +31,7 @@ Når du er inne på skjemaet kan du lagre det ved å bruke den grønne "Save"-kn
 
 Du kan hoppe mellom faner uten å måtte lagre, men fra tid til annen bør du lagre for ikke å miste data. Etter at du har lagret informasjonen vil den første fanen bli vist igjen.
 
-Under den siste fanen "send inn" vil observasjonen forsvinne når du setter "send inn observasjon"  til "ja" og lagrer. Når observasjonen er sendt vil du ikke kunne endre informasjonen lengre. Hvis du ønsker å legge til eller endre må du sende en [epost](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#contact).
+Under den siste fanen "send inn" vil observasjonen forsvinne når du setter "send inn observasjon"  til "ja" og lagrer. Når observasjonen er sendt vil du ikke kunne endre informasjonen lengre. Hvis du ønsker å legge til eller endre må du sende en [epost](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#kontakt).
 
 #Faner:
 
