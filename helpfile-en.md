@@ -36,57 +36,77 @@ On the last tab "Submit" when you set "Submit the observation" to "yes" and save
 #Tabs
 
 ##Travel/Trip
-**Observer's name:**
+**Observer's name:** Name of observer.
 
-**Observer's organisation:**
+**Observer's organisation:** Organisation of the observer. Of you are not at work, omit this.
 
-**Contact information/email of the person reporting observation:** We would like to et your email address (alt phone number) so we can contact you about the observation.
+**Contact information/address, email etc:** We would like to get your address (alternatively phone number) so we can contact you about the observation.
 
-**Platform:** Many observations are done by ship, but also other means of transport.
+**Email of the person reporting observation:** Is automatically filled with your login email address.
 
-**Platform comment:** Usually the ship name.
+**Platforms -boat, skis, kayak, scooter, plane etc:** Many observations are done by ship, but also other means of transport.
 
-**Start- and end date:** For the expedition, cruise, trip or similar.
+**Platform comment -vessel name:** Usually the ship name.
 
-**Link to NPI's expedition database:** Only for the Norwegian Polar Institute staff. The expedition database is located under https://data.npolar.no/expedition/
+**Start date:** For the expedition, cruise, trip or similar.
+
+**End date:** For the expedition, cruise, trip or similar.
+
+**Link to NPI's expedition database:** Only for the Norwegian Polar Institute staff, otherwise omit this field. The expedition database is located under https://data.npolar.no/expedition/
 
 
 ##Observation
 **Species:** Choose amongst the species from the list. If you saw a whale but don't know which one, you can choose whale(unspecified) or similarly seal(unspecified).
 
-If you saw an animal not on the list, choose "other species" and specify in the field below.
+**If other species is selected, please specify:** If you saw an animal not on the list, choose "other species" and specify in the field below.
 
 **Habitat:** Where did you see the animal - was it on shore, in the water, on ice or another place?
 
-**Number of males, females and adult of unknown sex:** count/estimate the number as closely as possible. This also goes for young adults or cub/calf/pups. The individuals should only be counted once. If in doubt, give the most likely number and specify in the observation comment field below.
+**Number of male adults:** Count/estimate the number as closely as possible. Only include adult males, juvenile males are added later. The individuals should only be counted once. If in doubt, write the most likely number and specify uncertainity in the observation comment field below.
+
+**Number of female adults:** Count/estimate the number as closely as possible. Only include adult females, juvenile females are added later. The individuals should only be counted once. If in doubt, write the most likely number and specify uncertainity in the observation comment field below.
+
+**Number of adults wen sex is unknown:** Sometimes it can be hard to tell the difference between males and females. If so, just add the number you saw here.The individuals should only be counted once. If in doubt, write the most likely number and specify uncertainity in the observation comment field below. 
+
+**Number of young adults, not included previously:** Here you can add juvenile adults. Altogether, individuals should be counted only once. If in doubt, use what you think is correct and specify uncertainity in the observation comment field below. 
+
+**Number of cubs/calfs/pups:** If you see any cubs/calfs/pups add those individuals in this field. In the comment below, please not how many offsprings each adult had if you saw more than one adult.
 
 **How old were the polar bear cubs:** Guess the age. It gives us valuable information about litters, survival rate etc.
 
-**In what condition were the poslar bear(s):** Suggest a number from 1 to 5 where 5 is very fat and 1 is very skinny.
+**What was the condition of the polar bear(s):** Suggest a number from 1 to 5 where 5 is very fat and 1 is very skinny.
 
-**Total number:** Summarize the number of individuals you saw.
+**Did you see a polar bear den?** If so, choose yes.
 
-**Observation comment:** Explain what you saw in your own words. If you saw several polar bear females with cubs please describe how many cubs belonges to each mother, f.ex. "one female with two cubs, another with one". It tells us more about the size of litters.
+**Number of unidentified:** If you did not see the individuals clearly, or are uncertain, you can add all individuals you are uncertain of here.
+
+**Observed dead of alive?** Normally we assume you saw them alive, if not, please select dead or unknown.
+
+**Total count:** Summarize the number of individuals you saw.
+
+**Observation comment:** Explain what you saw in your own words. If you saw several polar bear females with cubs please describe how many cubs belonged to each mother, f.ex. "one female with two cubs, another with one". It tells us more about the size of litters.
 
 ##Time/location
 **Observation date:** The date you observed the mammal.
 
-**Latitude and longitude:** We prefer these as decimal degrees to have a common reference to plot the locations on a map automatically. Thus we strive to avoid degrees, minutes and seconds. If you have data with these measurements, we hope that you will convert the measurements by means of converter, f.ex. https://www.fcc.gov/media/radio/dms-decimal
+**Latitude:** We prefer these as decimal degrees to have a common reference to plot the locations on a map automatically. Thus we strive to avoid degrees, minutes and seconds. If you have data with these measurements, we hope that you will convert the measurements, f.ex. by means of https://www.fcc.gov/media/radio/dms-decimal
 
-**Placename:** If you are unsure of the name, Svalbard placenames (http://stadnamn.npolar.no/stadnamn?lang=en) or TopoSvalbard (http://toposvalbard.npolar.no) can be used for name search. Anyway, if you don't have a placename the gps coordinates are the most important.
+**Longitude:** We prefer these as decimal degrees to have a common reference to plot the locations on a map automatically. Thus we strive to avoid degrees, minutes and seconds. If you have data with these measurements, we hope that you will convert the measurements, f.ex. by means of https://www.fcc.gov/media/radio/dms-decimal
 
-**Place comment:** Please describe in your own words where it was, especially if it is a larger area. If you saw a whale from shore it is nice to know for us that you used shore coordinates.
+**Placename:** If you are unsure of the name, Svalbard placenames (http://stadnamn.npolar.no/stadnamn?lang=en) or TopoSvalbard (http://toposvalbard.npolar.no) can be used for name search. Still, if you don't have the placename the gps coordinates are most important to us.
+
+**Place comment:** Please describe in your own words where it was, especially if it is a larger area. Was the polar bear hiding behind a rock or swimming at a far distance? If you saw a whale from shore it is good to know you used the GPS shore coordinates.
 
 ##Upload photo
-Images are great, especially if you have seen many individuals and have problems counting or if you are unsure of a species/have done an unusual observation. Here you can upload observation images. Remember to name the photographer if is is not you.
+Images are great, especially if you have seen many individuals and have problems counting, if you are unsure of a species or have done an unusual observation. Here you can upload observation images. Remember to name the photographer if it is not you.
 
 ##Excel file
-If an observation is stem from an Excel sheet, you can view the name of the schema and file size here.
+If an observation comes from from an Excel sheet, you can view the name of the schema and file size here. 
 
-It time being you may not upload Excelfiles yourself, but you can send these by email to mms-contact@npolar.no. If you have got feedback or comments, please also submit these by email rather than using the Excel sheet. The Excel sheets are mainly read by computers.
+At time being you cannot upload Excel files yourself, but we hope you will send these [by email to us](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#contact). If you have got feedback or comments, please also contact us rather than using the Excel sheet. The Excel sheets read by computers directly into our database.
 
 ##Submit
-Submit the observation: Set to "yes" if you have finished the observation form and are ready to submit. When you have set it to "yes" and saved, you can no longer change the observation information (and it will disappear from the user search).
+**Submit the observation:** Set to "yes" if you have finished the observation form and are ready to submit. When you have set it to "yes" and saved, you can no longer change the observation information (and it will disappear from the user search).
 
 ##Contact
 <a href="mailto:mms@npolar.no" onmouseover="this.href=this.href.replace(/x/g,'');">MMS Norwegian Polar Institute</a> 
