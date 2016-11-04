@@ -30,7 +30,7 @@ When you are on the edit page, you can save your data by using the green "Save" 
 
 You can switch between tabs as you wish without saving, but you should save from time to time not to loose data. After you have saved the information, the first tab page will appear again.
 
-On the last tab "Submit" when you set "Submit the observation" to "yes" and save, the observation will disappear from the search list. Once the observation is submitted you will not be able to change the information anymore. If you wish to add/change anything, [contact us](https://github.com/npolar/npdc-expedition/wiki/helpfile#contact).
+On the last tab "Submit" when you set "Submit the observation" to "yes" and save, the observation will disappear from the search list. Once the observation is submitted you will not be able to change the information anymore. If you wish to add/change anything, [contact us](https://github.com/npolar/npdc-sighting/wiki/helpfile#contact).
 
 
 #Tabs
