@@ -10,4 +10,7 @@ https://github.com/npolar/npdc-sighting/blob/master/docs/admin/trinn3!
 [Step 1 import to Excel](https://github.com/npolar/npdc-sighting/blob/master/docs/admin/trinn1.jpg)
 
 
+[[https://github.com/npolar/npdc-sighting/blob/master/docs/admin/trinn1.jpg | alt="Finish"]]
+
+
 
