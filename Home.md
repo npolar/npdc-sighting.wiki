@@ -16,7 +16,7 @@ Velkommen til wiki for observasjonsdatabasen for marine sjøpattedyr på Svalbar
 - [Submit](https://github.com/npolar/npdc-sighting/wiki/helpfile-en#submit) / [Send inn](https://github.com/npolar/npdc-sighting/wiki/helpfile-no#send-inn) <br />
 
 
-For fetching statistics
+[Import from CSV to Excel](https://github.com/npolar/npdc-sighting/wiki/import)
 
 
 
